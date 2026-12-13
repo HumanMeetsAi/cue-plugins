@@ -34,6 +34,8 @@ For a user-requested image, cue can fetch a public URL that the user or Claude s
 
 The connector sends tool requests to cue and returns the account-authorized results to Claude. Depending on the requested workflow, these can contain deck/document source and uploaded assets, titles and revision metadata, sharing recipients, notes and feedback, reader activity, or talk/transcript information. cue stores content and service records to provide the requested functionality. Claude's handling of the conversation is governed by your Anthropic account and its terms.
 
+For personal tracked links, invited readers and sign-in or email access, Cue shows a notice before recording a named read receipt. The sender can see when the content was opened, reading progress and time spent, linked to the reader’s account or the intended recipient of the link. Recording starts after six seconds of visible notice or when the reader dismisses it. Forwarded links cannot prove who read the content.
+
 cue's [privacy policy](https://cue.humanmeetsai.com/privacy) describes the service's collection, processors, retention, and deletion. It states that cue does not use user content to train models or sell or rent personal data. Reader records normally expire after 180 days and server error records after 90 days. Other content generally remains until deleted or the account is deleted; minimal abuse records, suppression records, and normal backup/cache lifetimes are exceptions. Published or downloaded copies cannot always be recalled. Use [your account](https://cue.humanmeetsai.com/account) for account deletion and [support](https://cue.humanmeetsai.com/support) for data requests.
 
 ## Support and terms
