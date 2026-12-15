@@ -1,8 +1,8 @@
 {
   "name": "cue-decks",
   "displayName": "Cue — Beyond Slides",
-  "version": "1.0.2",
-  "description": "Create, edit, and publish animated presentations and print-ready documents on cue. Connect your account to work on decks, share them, and review reader feedback.",
+  "version": "1.0.3",
+  "description": "Turn notes into animated presentations, pitch decks and workshop slides. Open a private preview, revise it in Claude and present with cue. Also supports print-ready documents.",
   "author": {
     "name": "HumanMeetsAI",
     "url": "https://cue.humanmeetsai.com"

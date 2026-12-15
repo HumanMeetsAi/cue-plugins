@@ -8,21 +8,39 @@ Create, edit, and publish animated presentations and print-ready documents on cu
 
 ## Connect your account
 
-A cue account with the relevant authoring or sharing permissions is required. The connector uses OAuth at https://cue.humanmeetsai.com/mcp. Sign in to cue in the browser and approve the connection. No API key, access token, or password belongs in this plugin's files.
+A cue account with the relevant authoring or sharing permissions is required. The connector uses OAuth at https://cue.humanmeetsai.com/mcp. No API key, access token, or password belongs in this plugin's files.
 
-On claude.ai and in Cowork, add or connect cue from the plugin's Connectors tab. In Claude Code, the plugin registers the remote server; use `/mcp` to complete its sign-in when needed. Account entitlements determine which cue features and limits are available. See [cue](https://cue.humanmeetsai.com) for the service and [connection help](https://cue.humanmeetsai.com/connect) for setup.
+1. In Claude.ai, open [Cue — Beyond Slides](https://claude.ai/plugins/id/6035ac59-63df-4503-9284-fd85d2ebd66f%40anthropic-plugin-directory?via=directory) and choose **Add** if needed. The plugin includes both the skill and the hosted connector.
+2. If cue already works, skip setup. Otherwise choose **Connect** for cue, sign in to cue and approve access. Return to Claude. If you cancel, you can resume later.
+3. In Cowork, look under Plugins (or Customize → Plugins) on the same account. In Claude Code, check `/mcp` and authenticate if prompted. Sync depends on settings, provider and organization policy. Use [direct setup](https://cue.humanmeetsai.com/connect?agent=claude-code) only if needed.
+
+Already using the [standalone connector](https://claude.ai/directory/cue-decks)? Keep your working connection. Only install a separate skill if you lack the bundled one.
+
+Open the private preview in Claude. Find the draft again on [cue home](https://cue.humanmeetsai.com/home) with the same cue account. Features and limits depend on your cue account.
 
 ## Try it
 
-- “Create a five-slide cue presentation about our quarterly product update for a ten-minute team meeting. Keep the first result as a draft.”
-- “Show my cue decks and revise the closing slide of the one titled Quarterly Update.”
-- “Publish this reviewed cue deck with the audience access I choose and give me its link.”
+### Which pitch wins?
+
+Compare two openings for one orange suitcase. The [cue starter](https://cue.humanmeetsai.com/templates/which-pitch-wins) includes two cinematic stills and two clips. No image or video tools are needed. Rehearse privately in English or Chinese. Studio sample votes are illustrative. Advance through the breakdown, then try writing an opening of your own. In a live talk the presenter can select a submitted question to show on stage.
+
+> Use cue’s which-pitch-wins template to create my own editable five-slide deck, including the videos and audience interactions. Show me the private preview. Don’t publish or share.
+
+### Make something of your own
+
+> Use cue to turn my notes into a visual five-minute presentation with a clear story, animated explanations and a relevant audience interaction. Show me a private preview. Don’t publish or share. [Paste notes here]
+
+### Try it with an audience
+
+> Use cue to open a talk on [my topic] with a phone vote. Hide results until I press Reveal, then show the real counts and a discussion question. Show me a private rehearsal. Don’t publish or share.
+
+For a live talk, first choose whether to publish and who can join. Open Asks on the voting slide, wait for the phones, select Reveal and discuss. Reopen starts a new round. For your own scenes, supply files or use available media tools.
 
 Describe the audience, language, length, and desired outcome. Review generated content before publishing. Publishing, changing sharing, unpublishing, and deletion affect content in your cue account; ask for the specific action you want.
 
 ## What the plugin contains and does
 
-The package contains a Markdown authoring skill, a JSON connection declaration, listing metadata, and a cue brand image. It has no hooks, local MCP executable, dependency installation, or bundled runtime. Its remote MCP tools run on cue's service. Tool names and availability can change with the hosted service and your account permissions.
+The package contains a Markdown authoring skill with local references for restoration, events and print, a JSON connection declaration, listing metadata, and a cue brand image. It has no hooks, local MCP executable, dependency installation, or bundled runtime. Its remote MCP tools run on cue's service. Tool names and availability can change with the hosted service and your account permissions.
 
 The skill guides Claude through creating or reading a server-held draft, editing source, submitting it to cue's validation/build service, checking the job, and returning its preview or published link. cue validates and renders the source on its servers. The skill may also guide account-authorized sharing, feedback, reader activity, talk, asset, and document workflows.
 
