@@ -4,11 +4,19 @@
 
 The plugin uses the Cue product mark. HumanMeetsAI is the publisher; its corporate logo is not the plugin icon.
 
-Create, edit, and publish animated presentations and print-ready documents on cue from a conversation. The plugin pairs cue's authoring skill with its hosted MCP connector, so Claude can work on your drafts, check the build, publish a link, revise an existing deck, and inspect feedback available to your account.
+Create, edit, and publish animated presentations and print-ready documents on cue from a conversation. The plugin pairs cue's authoring skill with its hosted MCP connector, so your assistant can work on your drafts, check the build, publish a link, revise an existing deck, and inspect feedback available to your account.
 
 ## Connect your account
 
 A cue account with the relevant authoring or sharing permissions is required. The connector uses OAuth at https://cue.humanmeetsai.com/mcp. No API key, access token, or password belongs in this plugin's files.
+
+### Grok Bot and Cursor
+
+The Cursor manifest includes the `cue-decks` skill and the hosted `cue` MCP server. After installing the plugin, connect **cue**, sign in with your email code and approve access. Start a new conversation and try the private preview below. Open the preview link while signed in to the same cue account.
+
+If only the server appears, check that the plugin is installed and the skill is enabled. Adding the MCP URL by itself connects the tools without installing the skill.
+
+### Claude
 
 1. In Claude.ai, open [Cue — Beyond Slides](https://claude.ai/plugins/id/6035ac59-63df-4503-9284-fd85d2ebd66f%40anthropic-plugin-directory?via=directory) and choose **Add** if needed. The plugin includes both the skill and the hosted connector.
 2. If cue already works, skip setup. Otherwise choose **Connect** for cue, sign in to cue and approve access. Return to Claude. If you cancel, you can resume later.
@@ -40,17 +48,17 @@ Describe the audience, language, length, and desired outcome. Review generated c
 
 ## What the plugin contains and does
 
-The package contains a Markdown authoring skill with local references for restoration, events and print, a JSON connection declaration, listing metadata, and a cue brand image. It has no hooks, local MCP executable, dependency installation, or bundled runtime. Its remote MCP tools run on cue's service. Tool names and availability can change with the hosted service and your account permissions.
+The package contains a Markdown authoring skill with local references for restoration, events and print, a JSON connection declaration, listing metadata, and a cue brand image. It has no hooks, local MCP executable, dependency installation, or bundled runtime. Both manifests use `.mcp.json`. Keep the root `mcp.json` identical for clients that look only at the default path. The remote MCP tools run on cue's service. Tool names and availability can change with the hosted service and your account permissions.
 
-The skill guides Claude through creating or reading a server-held draft, editing source, submitting it to cue's validation/build service, checking the job, and returning its preview or published link. cue validates and renders the source on its servers. The skill may also guide account-authorized sharing, feedback, reader activity, talk, asset, and document workflows.
+The skill guides your assistant through creating or reading a server-held draft, editing source, submitting it to cue's validation/build service, checking the job, and returning its preview or published link. cue validates and renders the source on its servers. The skill may also guide account-authorized sharing, feedback, reader activity, talk, asset, and document workflows.
 
 The skill uses `<CUE_URL>` for https://cue.humanmeetsai.com. It works with that site's template/library references and documentation. This package uses its bundled instructions; instruction updates arrive through a new plugin package version. It does not replace itself with remotely served behavioral instructions.
 
-For a user-requested image, cue can fetch a public URL that the user or Claude selects and store the uploaded asset with the deck. Private files are uploaded only through cue's upload flow. The skill references the public KaTeX supported-command documentation at https://katex.org/docs/support_table for formula syntax. The plugin does not collect browser history or import an address book.
+For a user-requested image, cue can fetch a public URL that you or your assistant select and store the uploaded asset with the deck. Private files are uploaded only through cue's upload flow. The skill references the public KaTeX supported-command documentation at https://katex.org/docs/support_table for formula syntax. The plugin does not collect browser history or import an address book.
 
 ## Data and access
 
-The connector sends tool requests to cue and returns the account-authorized results to Claude. Depending on the requested workflow, these can contain deck/document source and uploaded assets, titles and revision metadata, sharing recipients, notes and feedback, reader activity, or talk/transcript information. cue stores content and service records to provide the requested functionality. Claude's handling of the conversation is governed by your Anthropic account and its terms.
+The connector sends tool requests to cue and returns the account-authorized results to your assistant. Depending on the requested workflow, these can contain deck/document source and uploaded assets, titles and revision metadata, sharing recipients, notes and feedback, reader activity, or talk/transcript information. cue stores content and service records to provide the requested functionality. Your assistant provider’s terms and account settings govern how it handles the conversation.
 
 For personal tracked links, invited readers and sign-in or email access, Cue shows a notice before recording a named read receipt. The sender can see when the content was opened, reading progress and time spent, linked to the reader’s account or the intended recipient of the link. Recording starts after six seconds of visible notice or when the reader dismisses it. Forwarded links cannot prove who read the content.
 
