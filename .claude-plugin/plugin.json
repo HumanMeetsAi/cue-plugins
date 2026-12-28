@@ -1,7 +1,7 @@
 {
   "name": "cue-decks",
-  "displayName": "Cue — Beyond Slides",
-  "version": "1.0.3",
+  "displayName": "Cue | Pitch Decks & Slides",
+  "version": "1.0.4",
   "description": "Turn notes into animated presentations, pitch decks and workshop slides. Open a private preview, revise it in Claude and present with cue. Also supports print-ready documents.",
   "author": {
     "name": "HumanMeetsAI",
